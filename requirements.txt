@@ -1,0 +1,15 @@
+
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+nltk
+wordcloud
+google-api-python-client
+langdetect
+jupyter
+ipykernel
+tqdm
+scikit-learn-extra
