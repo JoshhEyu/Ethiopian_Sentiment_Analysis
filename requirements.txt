@@ -13,3 +13,5 @@ jupyter
 ipykernel
 tqdm
 scikit-learn-extra
+python-dotenv
+joblib

@@ -41,3 +41,10 @@ models/*
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Include final project visualizations
+!results/figures/clustering_comparison_svd.png
+!results/figures/hierarchical_dendrogram_sample.png
+!results/figures/kmeans_cluster_wordclouds.png
+!results/figures/sentiment_distribution_by_source.png
+!results/figures/weekly_comments_by_source.png
